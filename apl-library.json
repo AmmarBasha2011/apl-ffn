@@ -1,20 +1,20 @@
 {
-  "name": "ffn",
-  "package": "ffn",
-  "version": "1.0.0",
-  "title": "مكتبة ffn — مكتبة ffn للغة APL للغة APL",
-  "description": "مكتبة ffn للغة APL. كلمات عربية للغة APL تلف حزمة ffn.",
-  "entry": "ffn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ffn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ffn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ffn"
+ "name": "ffn",
+ "package": "ffn",
+ "version": "1.0.0",
+ "title": "مكتبة ffn للغة APL",
+ "description": "مكتبة ffn للغة APL. كلمات عربية للغة APL تلف حزمة ffn.",
+ "entry": "ffn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ffn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ffn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ffn"
 }
