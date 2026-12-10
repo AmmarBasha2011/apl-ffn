@@ -3,7 +3,7 @@
  "package": "ffn",
  "version": "1.0.0",
  "title": "مكتبة ffn للغة APL",
- "description": "مكتبة ffn للغة APL. كلمات عربية للغة APL تلف حزمة ffn.",
+ "description": "دوال مالية لتحليل بيانات الأسواق بأسماء عربية: مزوّدو البيانات وجلبها.",
  "entry": "ffn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
